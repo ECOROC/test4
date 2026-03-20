@@ -1,0 +1,9 @@
+pandas
+openpyxl
+pdfplumber
+anthropic
+streamlit>=1.35.0
+altair>=5.0.0
+python-dotenv
+numpy
+Pillow
